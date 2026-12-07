@@ -1,0 +1,69 @@
+/* Purrload — English */
+
+/* Dependency install */
+"dep.installing_ytdlp" = "Setting up the download engine…";
+"dep.installing_ffmpeg" = "Setting up media tools…";
+"dep.updating" = "Checking for engine updates…";
+
+/* Notifications */
+"notify.done_title" = "Download complete 🐱";
+"notify.failed_title" = "Download failed";
+
+/* Menu / tabs */
+"menu.downloads" = "Downloads";
+"menu.history" = "History";
+"menu.settings" = "Settings";
+"menu.open_folder" = "Open folder";
+"menu.quit" = "Quit";
+
+/* Status */
+"status.ready" = "Ready";
+"status.starting" = "Starting…";
+
+/* Empty states */
+"empty.no_downloads" = "No active downloads";
+"empty.no_downloads_hint" = "Open a page with a video and click the Purrload button.";
+"empty.no_history" = "No history yet";
+"empty.no_history_hint" = "Completed downloads will appear here.";
+"history.clear" = "Clear history";
+
+/* Row */
+"row.eta" = "ETA %@";
+
+/* Actions */
+"action.pause" = "Pause";
+"action.resume" = "Resume";
+"action.cancel" = "Cancel";
+"action.retry" = "Retry";
+"action.remove" = "Remove";
+"action.open_folder" = "Show in Finder";
+
+/* Settings */
+"settings.general" = "General";
+"settings.about" = "About";
+"settings.choose" = "Choose…";
+"settings.folder" = "Download folder";
+"settings.appearance" = "Appearance";
+"settings.theme" = "Theme";
+"settings.language" = "Language";
+"settings.system" = "System";
+"settings.notifications" = "Show notifications";
+"settings.autostart" = "Launch at login";
+"settings.autoupdate" = "Keep engine up to date";
+"settings.defaults" = "Defaults";
+"settings.default_quality" = "Default quality";
+"settings.default_audio" = "Default audio format";
+"settings.behavior" = "Behavior";
+"settings.max_concurrent" = "Simultaneous downloads: %d";
+"settings.warn_duplicates" = "Warn about duplicate downloads";
+"settings.playlists" = "Download whole playlists";
+
+/* Theme / language */
+"theme.system" = "System";
+"theme.light" = "Light";
+"theme.dark" = "Dark";
+"lang.system" = "System";
+
+/* About */
+"about.tagline" = "Smart one-click video downloader for macOS.";
+"about.legal" = "Only download content you own or have permission to download. You are responsible for complying with each site's terms and your local laws.";

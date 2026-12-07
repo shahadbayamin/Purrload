@@ -1,0 +1,69 @@
+/* Purrload — العربية */
+
+/* تثبيت المكوّنات */
+"dep.installing_ytdlp" = "جارٍ إعداد محرّك التنزيل…";
+"dep.installing_ffmpeg" = "جارٍ إعداد أدوات الوسائط…";
+"dep.updating" = "جارٍ التحقق من تحديثات المحرّك…";
+
+/* الإشعارات */
+"notify.done_title" = "اكتمل التنزيل 🐱";
+"notify.failed_title" = "فشل التنزيل";
+
+/* القوائم / التبويبات */
+"menu.downloads" = "التنزيلات";
+"menu.history" = "السجل";
+"menu.settings" = "الإعدادات";
+"menu.open_folder" = "فتح المجلد";
+"menu.quit" = "إنهاء";
+
+/* الحالة */
+"status.ready" = "جاهز";
+"status.starting" = "جارٍ البدء…";
+
+/* الحالات الفارغة */
+"empty.no_downloads" = "لا توجد تنزيلات نشطة";
+"empty.no_downloads_hint" = "افتح صفحة تحتوي على فيديو واضغط زر Purrload.";
+"empty.no_history" = "لا يوجد سجل بعد";
+"empty.no_history_hint" = "ستظهر هنا التنزيلات المكتملة.";
+"history.clear" = "مسح السجل";
+
+/* الصف */
+"row.eta" = "الوقت المتبقي %@";
+
+/* الإجراءات */
+"action.pause" = "إيقاف مؤقت";
+"action.resume" = "استئناف";
+"action.cancel" = "إلغاء";
+"action.retry" = "إعادة المحاولة";
+"action.remove" = "إزالة";
+"action.open_folder" = "إظهار في Finder";
+
+/* الإعدادات */
+"settings.general" = "عام";
+"settings.about" = "حول";
+"settings.choose" = "اختيار…";
+"settings.folder" = "مجلد التنزيل";
+"settings.appearance" = "المظهر";
+"settings.theme" = "السمة";
+"settings.language" = "اللغة";
+"settings.system" = "النظام";
+"settings.notifications" = "إظهار الإشعارات";
+"settings.autostart" = "التشغيل عند تسجيل الدخول";
+"settings.autoupdate" = "إبقاء المحرّك محدّثًا";
+"settings.defaults" = "الإعدادات الافتراضية";
+"settings.default_quality" = "الجودة الافتراضية";
+"settings.default_audio" = "صيغة الصوت الافتراضية";
+"settings.behavior" = "السلوك";
+"settings.max_concurrent" = "التنزيلات المتزامنة: %d";
+"settings.warn_duplicates" = "التنبيه عند تكرار التنزيل";
+"settings.playlists" = "تنزيل قوائم التشغيل كاملة";
+
+/* السمة / اللغة */
+"theme.system" = "النظام";
+"theme.light" = "فاتح";
+"theme.dark" = "داكن";
+"lang.system" = "النظام";
+
+/* حول */
+"about.tagline" = "أداة ذكية لتنزيل الفيديو بنقرة واحدة على macOS.";
+"about.legal" = "نزّل فقط المحتوى الذي تملكه أو لديك إذن بتنزيله. أنت مسؤول عن الالتزام بشروط كل موقع وقوانين بلدك.";

@@ -1,0 +1,45 @@
+{
+  "extName":        { "message": "Purrload — Video Downloader" },
+  "extDescription": { "message": "Detect and download videos from almost any website with one click, using the Purrload desktop app." },
+
+  "quality_best":  { "message": "Best" },
+  "quality_4k":    { "message": "4K" },
+  "quality_1440":  { "message": "1440p" },
+  "quality_1080":  { "message": "1080p" },
+  "quality_720":   { "message": "720p" },
+  "quality_480":   { "message": "480p" },
+  "quality_360":   { "message": "360p" },
+  "quality_audio": { "message": "Audio" },
+
+  "app_offline":      { "message": "Purrload app is not running" },
+  "app_offline_hint": { "message": "Launch the Purrload app to enable downloads." },
+
+  "video_n":       { "message": "Video $N$", "placeholders": { "N": { "content": "$1" } } },
+  "stream_video":  { "message": "Streaming video" },
+  "no_video":      { "message": "No downloadable video found here." },
+
+  "menu_downloads":   { "message": "Downloads" },
+  "menu_history":     { "message": "History" },
+  "menu_open_folder": { "message": "Open folder" },
+
+  "state_ready":   { "message": "Ready" },
+  "state_downloading": { "message": "Downloading" },
+  "state_offline": { "message": "Offline" },
+  "state_done":    { "message": "Done" },
+  "state_failed":  { "message": "Failed" },
+  "state_queued":  { "message": "Queued" },
+  "state_paused":  { "message": "Paused" },
+
+  "empty_downloads": { "message": "No active downloads." },
+  "empty_history":   { "message": "No history yet." },
+  "history_clear":   { "message": "Clear history" },
+  "history_delete":  { "message": "Delete" },
+  "count_items":     { "message": "$N$ item(s)", "placeholders": { "N": { "content": "$1" } } },
+  "eta":             { "message": "ETA $T$", "placeholders": { "T": { "content": "$1" } } },
+
+  "action_pause":       { "message": "Pause" },
+  "action_resume":      { "message": "Resume" },
+  "action_cancel":      { "message": "Cancel" },
+  "action_retry":       { "message": "Retry" },
+  "action_open_folder": { "message": "Show" }
+}

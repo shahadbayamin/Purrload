@@ -1,0 +1,45 @@
+{
+  "extName":        { "message": "Purrload — مُنزّل الفيديو" },
+  "extDescription": { "message": "اكتشف الفيديوهات ونزّلها من أي موقع تقريبًا بنقرة واحدة عبر تطبيق Purrload." },
+
+  "quality_best":  { "message": "الأفضل" },
+  "quality_4k":    { "message": "4K" },
+  "quality_1440":  { "message": "1440p" },
+  "quality_1080":  { "message": "1080p" },
+  "quality_720":   { "message": "720p" },
+  "quality_480":   { "message": "480p" },
+  "quality_360":   { "message": "360p" },
+  "quality_audio": { "message": "صوت فقط" },
+
+  "app_offline":      { "message": "تطبيق Purrload لا يعمل" },
+  "app_offline_hint": { "message": "شغّل تطبيق Purrload لتفعيل التنزيل." },
+
+  "video_n":       { "message": "فيديو $N$", "placeholders": { "N": { "content": "$1" } } },
+  "stream_video":  { "message": "فيديو متدفّق" },
+  "no_video":      { "message": "لا يوجد فيديو قابل للتنزيل هنا." },
+
+  "menu_downloads":   { "message": "التنزيلات" },
+  "menu_history":     { "message": "السجل" },
+  "menu_open_folder": { "message": "فتح المجلد" },
+
+  "state_ready":   { "message": "جاهز" },
+  "state_downloading": { "message": "جارٍ التنزيل" },
+  "state_offline": { "message": "غير متصل" },
+  "state_done":    { "message": "اكتمل" },
+  "state_failed":  { "message": "فشل" },
+  "state_queued":  { "message": "في الانتظار" },
+  "state_paused":  { "message": "متوقف" },
+
+  "empty_downloads": { "message": "لا توجد تنزيلات نشطة." },
+  "empty_history":   { "message": "لا يوجد سجل بعد." },
+  "history_clear":   { "message": "مسح السجل" },
+  "history_delete":  { "message": "حذف" },
+  "count_items":     { "message": "$N$ عنصر", "placeholders": { "N": { "content": "$1" } } },
+  "eta":             { "message": "المتبقي $T$", "placeholders": { "T": { "content": "$1" } } },
+
+  "action_pause":       { "message": "إيقاف" },
+  "action_resume":      { "message": "استئناف" },
+  "action_cancel":      { "message": "إلغاء" },
+  "action_retry":       { "message": "إعادة" },
+  "action_open_folder": { "message": "إظهار" }
+}

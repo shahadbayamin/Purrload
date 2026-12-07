@@ -1,0 +1,15 @@
+# macOS
+.DS_Store
+
+# Swift / SwiftPM
+.build/
+*.xcuserstate
+
+# Xcode
+DerivedData/
+build/
+*.xcuserdatad/
+xcuserdata/
+
+# build output zip (regenerated anytime)
+Purrload-ChromeStore.zip

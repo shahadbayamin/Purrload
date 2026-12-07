@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="popup.css">
+  <title>Purrload</title>
+</head>
+<body>
+  <header class="pp-head">
+    <img class="pp-cat" src="icons/icon-48.png" width="24" height="24" alt="Purrload">
+    <div class="pp-title">Purrload</div>
+    <span id="pp-status" class="pp-status offline"></span>
+  </header>
+
+  <div id="pp-offline" class="pp-offline" hidden>
+    <p data-i18n="app_offline">Purrload app is not running</p>
+    <span data-i18n="app_offline_hint">Launch the Purrload app to enable downloads.</span>
+  </div>
+
+  <nav class="pp-tabs">
+    <button class="pp-tab active" data-tab="downloads" data-i18n="menu_downloads">Downloads</button>
+    <button class="pp-tab" data-tab="history" data-i18n="menu_history">History</button>
+  </nav>
+
+  <main id="pp-list" class="pp-list"></main>
+
+  <footer class="pp-foot">
+    <span id="pp-count"></span>
+    <a href="#" id="pp-open" data-i18n="menu_open_folder">Open folder</a>
+  </footer>
+
+  <script src="config.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
